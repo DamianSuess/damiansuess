@@ -1,6 +1,6 @@
 # Hi there I'm Damian! 🤸🥷
 
-Founder of [Suess Labs](https://www.suesslabs.com) ([git](https://github.com/SuessLabs)) consulting and [Xeno Innovations, Inc.](https://xenoinc.com) ([git](https://github.com/XenoInc)). As an advocate for all things nerdy, my GitHub repos cover topics such as cross-platform, mobile, and firmware for embedded systems.
+Founder of [Suess Labs](https://www.suesslabs.com) ([GitHub/SuessLabs](https://github.com/SuessLabs)) consulting and [Xeno Innovations, Inc.](https://xenoinc.com) ([GitHub/XenoInc](https://github.com/XenoInc)). As an advocate for all things nerdy, my GitHub repos cover topics such as cross-platform, mobile, and firmware for embedded systems.
 
 Maintainer of:
 
